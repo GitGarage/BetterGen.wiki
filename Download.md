@@ -1,0 +1,1 @@
+[ALPHA_7_8](https://github.com/GitGarage/BetterGen/releases/download/1.1/BetterGen_v1.1_ALPHA_7_8.phar)
